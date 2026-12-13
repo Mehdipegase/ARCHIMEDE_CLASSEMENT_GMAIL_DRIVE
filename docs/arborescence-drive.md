@@ -98,6 +98,7 @@ Périmètre à préserver. Respecter les exclusions des flux et les règles spé
 00_INBOX_A_CLASSER
 01_ADMINISTRATIF
 01_ADMINISTRATIF_PERSONNEL
+    FORMATION & COMPETENCES
     [justificatifs confidentiels à vérifier]
 02_IMPOTS
 03_BANQUE
