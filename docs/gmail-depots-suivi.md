@@ -77,3 +77,18 @@ Ces chiffres incluent des copies et des documents potentiellement déjà classé
 Dernier lot : cinq références renommées (dont une déplacée vers le matériel), six copies exactes isolées, onze vérifications de métadonnées et SHA-256 réussies. Aucune suppression définitive. Une comparaison ciblée des anciens imports et dossiers fournisseurs, matériel, location et comptabilité a remonté vingt correspondances candidates par nom normalisé et taille ; ce nombre ne constitue pas un nombre de doublons confirmés. La validation SHA-256 reste obligatoire. Les factures d'une même commande avec références distinctes doivent rester séparées.
 
 Décision : le dépôt reste public pour l'instant. Documentation méthodologique uniquement, sans identifiants Drive, coordonnées, références de factures réelles, données privées ou journaux opérationnels.
+
+## Relevé complémentaire — traitement fournisseurs et inventaire PDF
+
+Lot suivant du 13 décembre 2026 : huit factures fournisseurs de référence renommées à partir des dates et numéros de facture attestés, huit copies exactes déplacées en quarantaine, seize contrôles de métadonnées et SHA-256 réussis, aucune suppression définitive. Les références distinctes d'une même commande sont conservées. Les montants ne sont pas ajoutés lorsqu'ils n'ont pas été vérifiés.
+
+Inventaire ciblé après ce lot : recherche paginée des PDF non supprimés, par dossier parent exact et identifiant unique. Les pages ont été parcourues jusqu'à absence de jeton suivant pour chacun des six dossiers.
+
+| Zone | PDF directs du dossier de saisie | PDF du sous-dossier PDF | Total PDF recensés |
+|---|---:|---:|---:|
+| Personnel | 174 | 290 | 464 |
+| Activité travaux | 69 | 209 | 278 |
+| Holding | 96 | 2514 | 2610 |
+| Total | 339 | 3013 | 3352 |
+
+Le relevé couvre seulement les PDF retournés par cette recherche, pas les images, autres formats, autres dossiers d'archives ni les fichiers déjà classés. Une autre liste limitée à 1000 éléments a retourné 195 PDF dans le sous-dossier travaux ; elle contient également de nombreux autres formats et ne constitue pas un inventaire exhaustif. Ne pas additionner les anciens compteurs de tous formats à ce relevé PDF. Les 3352 PDF recensés ne sont pas tous nécessairement non classés : certains peuvent avoir une référence identique déjà rangée. Le pourcentage de rangement global reste non calculable. Les prochains lots doivent prioriser les correspondances exactes avec les documents de référence et maintenir une trace privée des modifications.
