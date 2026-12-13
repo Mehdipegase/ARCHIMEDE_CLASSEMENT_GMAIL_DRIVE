@@ -1,0 +1,62 @@
+# Gmail, dépôts et suivi de progression
+
+Relevé de référence : 2026-12-13. Les libellés historiques sont conservés pour ne pas casser les filtres et automatisations. Les noms d'adresses et identifiants sont maintenus exclusivement dans le registre privé.
+
+## Organisation Gmail
+
+```text
+03 SOURCES EMAIL
+    PEGASE NATIF
+    MCA.IMMO13
+    MCA.RECHERCHE.IMMO
+    SCI SLIME
+    PHENIX STS
+    ACSM
+    TPMG CHIFFRAGE
+    SLI NEGOCE
+[libellés thématiques propres aux entités]
+[libellés d'action et dossiers en cours]
+[libellés techniques masqués, dont Pabbly]
+```
+
+Source d'un message et entité de destination sont deux informations distinctes. Un message transféré peut concerner une autre société. Ne pas supprimer de libellé, ne pas modifier de filtre, ni ajouter de flux en double sans vérifier les dépendances. Les comptes sources gardent une copie.
+
+## Matrice des comptes secondaires
+
+| Entité | Activité récente repérée dans Gmail central | Dépôt Drive partagé créé |
+|---|---|---|
+| Personnel | Oui | Oui |
+| Travaux | Oui | Non, général à configurer |
+| SCI active | Oui | Oui |
+| SCI historique | Non constatée sur 90 jours | Oui |
+| Négoce | Non constatée sur 90 jours | Oui |
+| ACSM | Non constatée sur 90 jours | Non |
+| Chiffrage TPMG | Oui | Oui |
+| Immobilier | Oui, libellé source | Non, à vérifier |
+
+Ces observations ne démontrent ni l'exhaustivité des transferts ni les permissions effectives des comptes secondaires. Aucun test de dépôt ou de transfert de bout en bout n'a été exécuté. L'accès connecté Gmail est celui du compte central uniquement.
+
+## Schéma d'indexation privé
+
+Réutiliser les index existants. Champs minimaux : identifiant Drive, nom original, nom actuel, entité, affaire, type, date attestée, montant et nature si applicable, compte source, identifiant message et pièce jointe si disponible, parent d'origine et actuel, SHA-256, statut, référence canonique, date de vérification, agent, retour arrière. Les colonnes de suivi ne doivent pas contenir de secrets. Les références juridiques existantes priment sur la convention générique.
+
+## Indicateurs
+
+- Structure racine : 10 espaces principaux présents sur 10 (100 % de création structurelle, pas de classement intégral).
+- Dépôts : 5 sur 8 prévus (62,5 % de création). Les droits restent à contrôler.
+- Sources secondaires avec activité repérée sur 90 jours : 5 sur 8 (62,5 %, activité observée, pas de preuve de transfert complet).
+- Trois anciens dossiers de saisie : listings limités à 100 éléments chacun, sous-dossiers compris ; inventaire non exhaustif. D'autres zones d'import historique existent.
+- Dernier lot : trois documents de référence reclassés, trois copies exactes mises en quarantaine, six vérifications SHA-256 réussies, zéro suppression définitive.
+- Pourcentage global de documents correctement classés : non calculable avec les données actuelles.
+
+## Calcul futur du taux réel
+
+Inventorier récursivement chaque dossier par ID avec pagination complète, sans suivre les raccourcis comme de nouvelles copies. Distinguer fichiers de référence validés, à vérifier, non classés, copies exactes isolées et éléments techniques exclus. Mesurer :
+1. Taux de traitement = (références validées + copies exactes isolées et vérifiées) / fichiers physiques inventoriés dans le périmètre, hors exclusions justifiées.
+2. Taux de classement des références = références validées / références identifiées à classer, doublons exclus.
+3. Couverture d'inventaire = dossiers entièrement parcourus / dossiers détectés, en explicitant les limites.
+Ne pas assimiler le simple emplacement dans un dossier à une validation du contenu. Dater le relevé, conserver les dénominateurs et réconcilier les compteurs.
+
+## Prochaines actions
+
+Inventorier les anciens dossiers de saisie et imports historiques avec pagination ; contrôler les flux existants ; tester un compte secondaire à la fois avec un fichier fictif ; vérifier propriété, droits et quota ; actualiser les index par lot. SCI active : exclusions spécifiques à respecter. Ne pas activer de nouvelle automatisation ni envoyer de message sans autorisation.
