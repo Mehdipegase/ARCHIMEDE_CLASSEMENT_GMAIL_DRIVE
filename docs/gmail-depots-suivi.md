@@ -100,3 +100,22 @@ Le 13 décembre 2026 : neuf documents de référence renommés et reclassés, si
 ## Lot suivant — séries de facturation récurrente
 
 Le 13 décembre 2026 : douze références renommées, dont dix déplacées vers les catégories de destination, trois copies exactes isolées, quinze opérations vérifiées par métadonnées et SHA-256, aucune suppression définitive. Douze factures mensuelles de comptabilité de la holding sont désormais réunies dans l'exercice 2026, présence contrôlée mois par mois sur le listing. Pour un fournisseur de services cloud, cinq factures de janvier à mai et un duplicata de novembre sont présents ; la valeur fiscale de ce duplicata reste à vérifier et les autres mois à rechercher. La facture de décembre 2025 reçue en janvier 2026 a été classée dans l'exercice 2025 selon la date de la pièce. Les factures d'une autre société ont été orientées vers ses achats. Aucun paiement ou encaissement n'est déduit de la présence des factures. Les recherches de références ne garantissent pas l'absence de doublons ailleurs. Les index opérationnels restent à réconcilier. Aucune modification des permissions, des flux actifs ou du classement de la SCI active.
+
+## Lot suivant — contrats, banque et gestion locative
+
+Le 13 décembre 2026 : trois références renommées et déplacées (une lettre de mission signée, un mandat de facturation électronique et une facture de frais bancaires), trois copies exactes de comptes rendus de gestion locative isolées. Six contrôles post-opération réussis par métadonnées et SHA-256. Les références locatives restent dans le pilotage immobilier, sans modifier ce dossier actif. Une pièce de la SCI active repérée dans les imports est restée en place conformément aux exclusions. Aucune suppression, modification des droits ni activation de flux.
+
+### Compteur de reprise
+
+Inventaire paginé des six dossiers de saisie et PDF avant le lot : 3 329 PDF distincts, dont 2 587 dans les imports de la holding, 464 dans les imports personnels et 278 dans ceux de l'activité travaux. Après les six sorties vérifiées du sous-dossier historique PDF de la holding : solde arithmétique attendu de 3 323 PDF (2 581 holding, 464 personnel, 278 travaux), sous réserve de changements concomitants. Base antérieure : 3 352 PDF. Réduction nette attendue : 29 PDF, soit environ 0,87 % de la base ciblée. Cette mesure n'est pas le taux global de classement du Drive.
+
+### Conditions de clôture du projet
+
+1. Inventorier tous les autres dossiers historiques et formats, en excluant les raccourcis du comptage physique et en respectant les périmètres protégés.
+2. Traiter les candidats par empreinte exacte et lire les documents uniques avant classement ; journal privé de retour arrière et réconciliation des index existants.
+3. Vérifier les huit anciens raccourcis, créer les trois dépôts manquants si les espaces appropriés sont disponibles ; valider les droits des huit comptes secondaires et leurs transferts de bout en bout.
+4. Auditer les déclencheurs, connexions, historiques et dépendances des flux existants ; ne rien activer avant validation.
+5. Tester sur une pièce fictive autorisée, vérifier le propriétaire, le quota, le classement, le journal et l'absence de doublon.
+6. Valider les exceptions et les compteurs ; aucune suppression définitive sans décision explicite.
+
+Les registres opérationnels et identifiants restent privés. Le suivi public ne comporte que des données agrégées et des règles générales.
