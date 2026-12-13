@@ -27,4 +27,7 @@ Ce dépôt est destiné à la méthode générale. Aucun document réel, adresse
 - [Architecture des accès et dépôts](docs/architecture-acces-depots.md)
 - [Procédure NommaDocs et contrôle des migrations](docs/procedure-nommadocs.md)
 
-État : documentation initiale. La présence de cette documentation ne signifie pas que les automatisations sont installées ou testées.
+- [Arborescence Drive constatée et sous-dossiers](docs/arborescence-drive.md)
+- [Gmail, dépôts et suivi de progression](docs/gmail-depots-suivi.md)
+
+État au 13 décembre 2026 : arborescence principale relevée, rangement historique en cours, cinq dépôts créés, droits et automatisations non validés de bout en bout. Voir les indicateurs datés dans le suivi. La présence de cette documentation ne signifie pas que les automatisations sont installées ou testées.
