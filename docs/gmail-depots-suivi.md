@@ -119,3 +119,13 @@ Inventaire paginé des six dossiers de saisie et PDF avant le lot : 3 329 PDF di
 6. Valider les exceptions et les compteurs ; aucune suppression définitive sans décision explicite.
 
 Les registres opérationnels et identifiants restent privés. Le suivi public ne comporte que des données agrégées et des règles générales.
+
+## Lot suivant — inventaire par lots et pilote Apps Script
+
+Huit copies exactes d'anciens justificatifs de la holding ont été isolées après comparaison SHA-256, contrôle des droits et vérification des parents après déplacement. Les huit références déjà rangées restent en place. Aucune suppression définitive, modification des droits ou activation d'un flux.
+
+Le module apps-script/Inventaire.gs et son manifeste sont enregistrés dans le dépôt. Le pilote lit les métadonnées des dossiers explicitement autorisés, conserve un état de pagination, compare les empreintes exactes, tailles et types MIME, et écrit les candidats dans un tableau privé. Il ne classe ni ne supprime les fichiers automatiquement. Les tests de logique sur données fictives ont réussi ; l'exécution Apps Script réelle reste à valider. Un classeur pilote local avec six sources, sept références, cinq exclusions et le journal privé du dernier lot a été préparé. L'import natif dans Drive n'a pas abouti ; le classeur doit être importé et le projet lié installé depuis Google Sheets. Aucun déclencheur n'est configuré.
+
+La passerelle historique Gmail retrouvée contient un mécanisme d'envoi et un installateur de déclencheur : elle reste inchangée. Sa présence ne prouve pas l'activation du déclencheur. Les flux Pabbly ne sont pas audités de bout en bout.
+
+L'inventaire direct élargi a renvoyé 3 680 fichiers dans un seul sous-dossier historique (huit pages, pagination non terminée) et 1 246 dans son dossier parent direct (trois pages terminées), tous formats confondus. Ces nombres ne doivent pas être additionnés aux compteurs PDF comme s'il s'agissait de fichiers distincts supplémentaires. Le pilote ne parcourt pas encore récursivement les sous-dossiers. Les statistiques globales restent incomplètes.
