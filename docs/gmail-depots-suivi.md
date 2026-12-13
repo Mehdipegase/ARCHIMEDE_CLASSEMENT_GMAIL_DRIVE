@@ -60,3 +60,20 @@ Ne pas assimiler le simple emplacement dans un dossier à une validation du cont
 ## Prochaines actions
 
 Inventorier les anciens dossiers de saisie et imports historiques avec pagination ; contrôler les flux existants ; tester un compte secondaire à la fois avec un fichier fictif ; vérifier propriété, droits et quota ; actualiser les index par lot. SCI active : exclusions spécifiques à respecter. Ne pas activer de nouvelle automatisation ni envoyer de message sans autorisation.
+
+## Relevé complémentaire du 13 décembre 2026
+
+Inventaire direct élargi à 1 000 éléments par dossier, avant les quatre dernières mises en quarantaine du lot :
+
+| Zone | Fichiers recensés |
+|---|---:|
+| Personnel — saisie et PDF | 578 |
+| Activité travaux — saisie et PDF | au moins 1 192 |
+| Holding — saisie et sous-dossiers | au moins 1 998 |
+| Total | au moins 3 768 |
+
+Ces chiffres incluent des copies et des documents potentiellement déjà classés ailleurs. Ils ne constituent pas le dénominateur de tout le Drive. Plusieurs listes atteignent la limite de 1 000 résultats ; une demande de 10 000 a été rejetée par le fournisseur. Les autres imports historiques ne sont pas inclus.
+
+Dernier lot : cinq références renommées (dont une déplacée vers le matériel), six copies exactes isolées, onze vérifications de métadonnées et SHA-256 réussies. Aucune suppression définitive. Une comparaison ciblée des anciens imports et dossiers fournisseurs, matériel, location et comptabilité a remonté vingt correspondances candidates par nom normalisé et taille ; ce nombre ne constitue pas un nombre de doublons confirmés. La validation SHA-256 reste obligatoire. Les factures d'une même commande avec références distinctes doivent rester séparées.
+
+Décision : le dépôt reste public pour l'instant. Documentation méthodologique uniquement, sans identifiants Drive, coordonnées, références de factures réelles, données privées ou journaux opérationnels.
